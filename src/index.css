@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@plugin "daisyui"{
+      themes: light --default;
+}
+;
+
+section{
+      max-width: 1400px;
+      margin: auto;
+      padding: 0 20px;
+}
+.headline{
+      font-family: 'Rancho', cursive;
+      font-size: 48px;
+      color: #331A15;
+      text-shadow: 0 2px 4px #331A15;
+
+}
